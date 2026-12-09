@@ -10,14 +10,14 @@
 # image-shrink-lite
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/image-shrink-lite/blob/main/LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Tests](https://github.com/tidybytetools/image-shrink-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/tidybytetools/image-shrink-lite/actions/workflows/tests.yml)
 
 Free tool that converts and compresses images on your computer to WebP, JPEG or PNG. It can shrink big photos, turns phone photos the right way up, and removes hidden photo data (EXIF and GPS) by default.
 
 Need it at scale in the cloud? The pay-per-use [Image Converter: WebP, JPEG, PNG](https://apify.com/tidybytetools/image-converter-compressor?utm_source=github&utm_medium=readme&utm_campaign=image-shrink-lite) on Apify costs $0.002 per image up to 500 KB, $0.003 per larger image, failed images free. It takes image links, base64 images or a scraper's dataset, reads HEIC, and gives one zip of all files in the cloud.
 
-Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.9 and newer, on Windows, Mac and Linux.
+Plain code, not AI, so the same input always gives the same output. Runs on your own computer. Your files are never changed. MIT license. Python 3.10 and newer, on Windows, Mac and Linux.
 
 Also searched as: ES: comprimir imágenes, convertir a WebP / PT: comprimir imagens / DE: Bilder komprimieren / FR: compresser des images / JA: 画像圧縮 WebP変換
 
