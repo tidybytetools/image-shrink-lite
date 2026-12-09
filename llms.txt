@@ -1,0 +1,9 @@
+# image-shrink-lite
+
+> Convert and compress local images to WebP, JPEG or PNG. Resize, auto-rotate, strip EXIF.
+
+- Install: pip install git+https://github.com/tidybytetools/image-shrink-lite
+- Command: image-shrink-lite --help
+- Exit codes: 0 ok, 1 some items failed, 2 bad input
+- Cloud version (pay per use): https://apify.com/tidybytetools/image-converter-compressor
+- License: MIT
